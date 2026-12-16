@@ -1,8 +1,10 @@
 ---
 import { type CollectionEntry, getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import FormattedDate from '../../components/FormattedDate.astro';
 import ProjectPreview from '../../components/ProjectPreview.astro';
 import { sortItemsByDateDesc } from '../../utils/data-utils';
+import { breadcrumbSchema, personId } from '../../utils/schema';
 
 export async function getStaticPaths() {
     const projects = (await getCollection('projects')).sort(sortItemsByDateDesc);
@@ -20,14 +22,42 @@ export async function getStaticPaths() {
 type Props = { project: CollectionEntry<'projects'>; prevProject: CollectionEntry<'projects'>; nextProject: CollectionEntry<'projects'> };
 
 const { project, prevProject, nextProject } = Astro.props;
-const { title, description, seo } = project.data;
+const { title, description, publishDate, updatedDate, company, role, period, seo } = project.data;
 const { Content } = await project.render();
+
+const site = Astro.site ?? new URL(Astro.url.origin);
+const path = `/projects/${project.slug}/`;
+const jsonLd = [
+    {
+        '@type': 'Article',
+        '@id': new URL(`${path}#article`, site).toString(),
+        headline: title,
+        description: seo?.description ?? description,
+        url: new URL(path, site).toString(),
+        image: seo?.image?.src ? new URL(seo.image.src, site).toString() : undefined,
+        datePublished: publishDate.toISOString(),
+        dateModified: (updatedDate ?? publishDate).toISOString(),
+        author: { '@id': personId(site) },
+        about: company && company !== 'Side project' ? { '@type': 'Organization', name: company } : undefined,
+        inLanguage: 'en'
+    },
+    breadcrumbSchema(site, [
+        { name: 'Home', path: '/' },
+        { name: 'Work', path: '/projects/' },
+        { name: title, path }
+    ])
+];
 ---
 
-<BaseLayout title={seo?.title ?? title} description={seo?.description ?? description} image={seo?.image} pageType="article" showHeader={false}>
+<BaseLayout title={seo?.title ?? title} description={seo?.description ?? description} image={seo?.image} pageType="article" showHeader={false} jsonLd={jsonLd}>
     <article class="mb-16 sm:mb-24">
         <header class="mb-8">
             <h1 class="text-3xl leading-tight font-serif font-medium sm:text-5xl sm:leading-tight">{title}</h1>
+            <p class="mt-4 text-sm">
+                {company && <span>{company} · </span>}
+                {role && <span>{role} · </span>}
+                {period ? <span>{period}</span> : <FormattedDate date={publishDate} />}
+            </p>
         </header>
         <div class="max-w-none prose prose-dante sm:prose-lg">
             <Content />

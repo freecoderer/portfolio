@@ -1,0 +1,72 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectPreview from '../../components/ProjectPreview.astro';
+import { sortItemsByDateDesc } from '../../utils/data-utils';
+import { breadcrumbSchema } from '../../utils/schema';
+
+const projects = (await getCollection('projects')).sort(sortItemsByDateDesc);
+
+const groups = [
+    {
+        id: 'music',
+        title: 'Music technology',
+        intro: 'What I do now at Neutune, an AI music company in Seoul, and the music products I built before that.'
+    },
+    {
+        id: 'personal',
+        title: 'Personal music tools',
+        intro: 'Tools I build for my own music-making: AI in the DAW, songwriting aids and a home studio that works with me.'
+    },
+    {
+        id: 'study',
+        title: 'Graduate study',
+        intro: 'My M.S. in Computer Science at Georgia Tech (OMSCS), specializing in Human-Computer Interaction.'
+    },
+    {
+        id: 'operations',
+        title: 'Global operations',
+        intro: 'Roles before music became my job: multi-market, multi-country and multilingual operations work that I now bring to music teams.'
+    },
+    {
+        id: 'early',
+        title: 'Earlier projects',
+        intro: 'University and high-school projects where I learned to prototype, build software and work in teams.'
+    }
+] as const;
+
+const site = Astro.site ?? new URL(Astro.url.origin);
+const jsonLd = [
+    breadcrumbSchema(site, [
+        { name: 'Home', path: '/' },
+        { name: 'Work', path: '/projects/' }
+    ])
+];
+---
+
+<BaseLayout
+    title="Work"
+    description="Music-tech case studies from Neutune (MixAudio, NeuSynth), Georgia Tech OMSCS projects, operations work at PTKOREA, Equinix and 11st, and earlier projects."
+    showHeader={false}
+    jsonLd={jsonLd}
+>
+    <h1 class="mb-12 text-2xl leading-tight font-serif italic sm:mb-16 sm:text-4xl">Work</h1>
+    {
+        groups.map((group) => {
+            const items = projects.filter((project) => project.data.category === group.id);
+            return (
+                items.length > 0 && (
+                    <section class="mb-16 sm:mb-24" aria-labelledby={`group-${group.id}`}>
+                        <h2 id={`group-${group.id}`} class="text-xl font-serif italic sm:text-2xl">
+                            {group.title}
+                        </h2>
+                        <p class="mt-2 mb-10 text-sm leading-normal sm:mb-12">{group.intro}</p>
+                        {items.map((project) => (
+                            <ProjectPreview project={project} class="mb-10 sm:mb-12" headingLevel="h3" />
+                        ))}
+                    </section>
+                )
+            );
+        })
+    }
+</BaseLayout>

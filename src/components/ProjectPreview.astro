@@ -1,12 +1,12 @@
 ---
 import { type CollectionEntry } from 'astro:content';
 import ArrowRight from '../icons/ArrowRight.astro';
-import FormattedDate from "./FormattedDate.astro";
+import FormattedDate from './FormattedDate.astro';
 
 type Props = { project: CollectionEntry<'projects'>; class?: string; headingLevel?: 'h2' | 'h3' };
 
 const { project, class: className, headingLevel = 'h2' } = Astro.props;
-const { title, description, publishDate, updatedDate, src } = project.data;
+const { title, description, publishDate, updatedDate, company, period } = project.data;
 const TitleTag = headingLevel;
 ---
 
@@ -18,15 +18,16 @@ const TitleTag = headingLevel;
             {title}
         </TitleTag>
         <div class="mt-1 text-sm leading-normal">
-            <FormattedDate date={publishDate} />
+            {company && <span>{company} · </span>}
+            {period ? <span>{period}</span> : <FormattedDate date={publishDate} />}
             {
-                updatedDate && (
-                            <>
-                                {' '}
-                                <span>
+                !period && updatedDate && (
+                    <>
+                        {' '}
+                        <span>
                             (Updated on <FormattedDate date={updatedDate} />)
                         </span>
-                            </>
+                    </>
                 )
             }
         </div>

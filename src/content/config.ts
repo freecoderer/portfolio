@@ -36,7 +36,14 @@ const projects = defineCollection({
         title: z.string(),
         description: z.string().optional(),
         publishDate: z.coerce.date(),
+        updatedDate: z.coerce.date().optional(),
         isFeatured: z.boolean().default(false),
+        /** Groups the Work page: music technology, personal music tools, graduate study, global operations roles, or earlier projects. */
+        category: z.enum(['music', 'personal', 'study', 'operations', 'early']).default('early'),
+        company: z.string().optional(),
+        role: z.string().optional(),
+        /** Human-readable time span shown instead of the publish date, e.g. 'Nov 2025 – Present'. */
+        period: z.string().optional(),
         seo: seoSchema.optional()
     })
 });

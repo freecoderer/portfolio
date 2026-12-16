@@ -1,0 +1,75 @@
+# Netlify redirects. Keeps old URLs working after the December 2026 restructure.
+
+# Merged pages
+/certification          /about/#certifications          301
+/activities             /about/#leadership-and-awards   301
+/activities/*           /about/#leadership-and-awards   301
+
+# The Work page is now one grouped page instead of paginated lists
+/projects/2              /projects/   301
+/projects/3              /projects/   301
+/projects/4              /projects/   301
+
+# Removed case study
+/projects/neutune-delivery-operations   /about/   301
+
+# Renamed writing
+/blog/post-1            /blog/why-i-build-in-music-tech/  301
+/tags/introduce         /blog/                            301
+
+# Old sitemap location (the integration now writes sitemap-index.xml)
+/sitemap.xml            /sitemap-index.xml                301
+
+# Renamed project pages (old /projects/project-N and the /project-N paths from the old static sitemap)
+/projects/project-1      /projects/mylist/  301
+/project-1               /projects/mylist/  301
+/projects/project-2      /projects/neo-trinity/  301
+/project-2               /projects/neo-trinity/  301
+/projects/project-3      /projects/zoop/  301
+/project-3               /projects/zoop/  301
+/projects/project-4      /projects/my-green/  301
+/project-4               /projects/my-green/  301
+/projects/project-5      /projects/iso-27005-risk-management/  301
+/project-5               /projects/iso-27005-risk-management/  301
+/projects/project-6      /projects/digital-forensics/  301
+/project-6               /projects/digital-forensics/  301
+/projects/project-7      /projects/java-chat-app/  301
+/project-7               /projects/java-chat-app/  301
+/projects/project-8      /projects/raspberry-pi-weather-home-automation/  301
+/project-8               /projects/raspberry-pi-weather-home-automation/  301
+/projects/project-9      /projects/arduino-safety-blinkers/  301
+/project-9               /projects/arduino-safety-blinkers/  301
+/projects/project-10     /projects/subway-congestion/  301
+/project-10              /projects/subway-congestion/  301
+/projects/projcet-11     /projects/orange-pi-web-server/  301
+/projcet-11              /projects/orange-pi-web-server/  301
+/projects/project-11     /projects/orange-pi-web-server/  301
+/project-11              /projects/orange-pi-web-server/  301
+/projects/project-12     /projects/swedish-laundry/  301
+/project-12              /projects/swedish-laundry/  301
+/projects/project-13     /projects/mango-frontend/  301
+/project-13              /projects/mango-frontend/  301
+/projects/project-14     /projects/yample/  301
+/project-14              /projects/yample/  301
+/projects/project-15     /projects/opengate-accessibility-quiz/  301
+/project-15              /projects/opengate-accessibility-quiz/  301
+/projects/project-16     /projects/app-inventor-history-quiz/  301
+/project-16              /projects/app-inventor-history-quiz/  301
+/projects/project-17     /projects/arduino-fine-dust-sensor/  301
+/project-17              /projects/arduino-fine-dust-sensor/  301
+/projects/project-18     /projects/arduino-hair-loss-device/  301
+/project-18              /projects/arduino-hair-loss-device/  301
+/projects/project-19     /projects/arduino-korean-mood-lamp/  301
+/project-19              /projects/arduino-korean-mood-lamp/  301
+/projects/project-20     /projects/11st-competitor-popup-benchmarking/  301
+/project-20              /projects/11st-competitor-popup-benchmarking/  301
+/projects/project-21     /projects/duett/  301
+/project-21              /projects/duett/  301
+/projects/project-22     /projects/11st-home-popup/  301
+/project-22              /projects/11st-home-popup/  301
+/projects/project-23     /projects/equinix-isms-audit/  301
+/project-23              /projects/equinix-isms-audit/  301
+/projects/project-24     /projects/ptkorea-translation-qa-dashboard/  301
+/project-24              /projects/ptkorea-translation-qa-dashboard/  301
+/projects/project-25     /projects/ptkorea-translation-qa-tool/  301
+/project-25              /projects/ptkorea-translation-qa-tool/  301

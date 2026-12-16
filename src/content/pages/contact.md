@@ -2,14 +2,14 @@
 title: Get in touch
 seo:
   title: Contact
-  description: Get in touch through email or social media! Let me know how I can help.
-  keywords: [김동현 PM, Donghyeon Kim PM, 연락처, Contact, 프로젝트 문의, Project Inquiry, 포트폴리오 연락, Portfolio Contact]
+  description: 'Contact Dong Hyeon Kim (김동현), a Seoul-based music-tech operations specialist at Neutune. Email, LinkedIn and GitHub.'
 ---
 
-Thank you for reaching out! Whether you have a question, a suggestion, or just want to share your thoughts, I'm all ears. Feel free to get in touch through any of the methods below:
+I'm always happy to hear from people across the music industry, whether you work at a label, publisher, streaming service or music-tech company, in Korea or abroad, or you're building tools for artists, producers or listeners. Questions about my work, ideas to swap, or just a good conversation about music tech are all welcome.
 
-_Email:_
-Feel free to drop me an email at [donggood7@naver.com](mailto:example@example.com), and I'll do my best to respond as soon as possible.
+- **Email:** [donggood7@naver.com](mailto:donggood7@naver.com)
+- **LinkedIn:** [Dong Hyeon Kim](https://www.linkedin.com/in/kdh1999/)
+- **GitHub:** [freecoderer](https://github.com/freecoderer)
+- **Instagram:** [@cu_string](https://www.instagram.com/cu_string/)
 
-_Social Media:_
-Connect with me on social media as well. Find me on [LinkedIn](https://www.linkedin.com/in/dong-hyeon-kim-2ba75123a) or  [Instagram](https://www.instagram.com/cu_string/).
+I'm based in Seoul, South Korea (KST, UTC+9), and I work in English and Korean.

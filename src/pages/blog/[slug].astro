@@ -7,6 +7,7 @@ import PostPreview from '../../components/PostPreview.astro';
 import Subscribe from '../../components/Subscribe.astro';
 import { sortItemsByDateDesc } from '../../utils/data-utils';
 import { slugify } from '../../utils/common-utils';
+import { breadcrumbSchema, personId } from '../../utils/schema';
 
 export async function getStaticPaths() {
     const posts = (await getCollection('blog')).sort(sortItemsByDateDesc);
@@ -27,9 +28,32 @@ const { href } = Astro.url;
 const { post, prevPost, nextPost } = Astro.props;
 const { title, publishDate, updatedDate, excerpt, tags = [], seo } = post.data;
 const { Content } = await post.render();
+
+const site = Astro.site ?? new URL(Astro.url.origin);
+const path = `/blog/${post.slug}/`;
+const jsonLd = [
+    {
+        '@type': 'BlogPosting',
+        '@id': new URL(`${path}#article`, site).toString(),
+        headline: title,
+        description: seo?.description ?? excerpt,
+        url: new URL(path, site).toString(),
+        image: seo?.image?.src ? new URL(seo.image.src, site).toString() : undefined,
+        datePublished: publishDate.toISOString(),
+        dateModified: (updatedDate ?? publishDate).toISOString(),
+        author: { '@id': personId(site) },
+        keywords: tags,
+        inLanguage: 'en'
+    },
+    breadcrumbSchema(site, [
+        { name: 'Home', path: '/' },
+        { name: 'Writing', path: '/blog/' },
+        { name: title, path }
+    ])
+];
 ---
 
-<BaseLayout title={seo?.title ?? title} description={seo?.description ?? excerpt} image={seo?.image} pageType="article" showHeader={false}>
+<BaseLayout title={seo?.title ?? title} description={seo?.description ?? excerpt} image={seo?.image} pageType="article" showHeader={false} jsonLd={jsonLd}>
     <article class="mb-16 sm:mb-24">
         <header class="mb-8">
             <h1 class="text-3xl leading-tight font-serif font-medium sm:text-5xl sm:leading-tight">{title}</h1>

@@ -6,7 +6,7 @@ import { sortItemsByDateDesc } from '../utils/data-utils.ts';
 export async function GET(context) {
     const posts = (await getCollection('blog')).sort(sortItemsByDateDesc);
     return rss({
-        title: siteConfig.title,
+        title: `${siteConfig.title} · Writing`,
         description: siteConfig.description,
         site: context.site,
         items: posts.map((item) => ({

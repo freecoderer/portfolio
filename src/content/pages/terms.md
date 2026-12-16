@@ -2,11 +2,8 @@
 title: Terms of Service
 seo:
   title: Terms of Service
-  description: Explore the terms and conditions of Dante website for a clear understanding of guidelines and responsibilities.
-  keywords: [김동현 PM, Donghyeon Kim PM, 이용약관, Terms of Use, 사이트 정책, Site Policy]
+  description: Terms of use for the portfolio website of Dong Hyeon Kim (김동현).
 ---
-## 📜 Terms of Service
-
 **Last Updated: January 11, 2024**
 
 Welcome to the Portfolio of Donghyeon Kim ("the Website"). By accessing or using our Website, you agree to comply with these Terms of Service ("Terms") and our Privacy Policy.

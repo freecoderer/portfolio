@@ -1,37 +1,35 @@
 ---
 import siteConfig from '../data/site-config';
+import { personSchema, serializeGraph, websiteSchema } from '../utils/schema';
 import '../styles/global.css';
 
 export type Props = {
     title?: string;
     description?: string;
     image?: { src: string; alt?: string };
-    pageType?: 'website' | 'article';
+    pageType?: 'website' | 'article' | 'profile';
+    /** Extra schema.org nodes for this page; the site-wide Person and WebSite nodes are always included. */
+    jsonLd?: Record<string, unknown>[];
 };
 
-const { description = '', image = siteConfig.image, pageType = 'website' } = Astro.props;
-const title = [Astro.props.title, siteConfig.title].filter(Boolean).join(' | ');
+const { description = siteConfig.description, image = siteConfig.image, pageType = 'website', jsonLd = [] } = Astro.props;
+const site = Astro.site ?? new URL(Astro.url.origin);
+const title = Astro.props.title ? `${Astro.props.title} | ${siteConfig.title}` : siteConfig.seoTitle;
 const resolvedImage = image?.src
     ? {
-          src: new URL(image.src, Astro.site).toString(),
+          src: new URL(image.src, site).toString(),
           alt: image.alt
       }
     : undefined;
-const canonicalURL = new URL(Astro.request.url, Astro.site);
 
-/**
- * Enforce some standard canonical URL formatting across the site.
- */
-function formatCanonicalURL(url: string | URL) {
-    const path = url.toString();
-    const hasQueryParams = path.includes('?');
-    // If there are query params, make sure the URL has no trailing slash
-    if (hasQueryParams) {
-        path.replace(/\/?$/, '');
-    }
-    // otherwise, canonical URL always has a trailing slash
-    return path.replace(/\/?$/, hasQueryParams ? '' : '/');
+// Canonical URLs always use the production origin and end with a trailing slash (except files like /rss.xml).
+const canonicalURL = new URL(Astro.url.pathname, site);
+if (!canonicalURL.pathname.endsWith('/') && !/\.[a-z0-9]+$/i.test(canonicalURL.pathname)) {
+    canonicalURL.pathname += '/';
 }
+const canonical = canonicalURL.toString();
+const ogType = pageType === 'profile' ? 'profile' : pageType;
+const graph = serializeGraph([websiteSchema(site), personSchema(site), ...jsonLd]);
 ---
 
 <!-- High Priority Global Metadata -->
@@ -51,24 +49,32 @@ function formatCanonicalURL(url: string | URL) {
 <!-- Low Priority Global Metadata -->
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="sitemap" href="/sitemap-index.xml" />
-<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="RSS" />
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title={`${siteConfig.title} · Writing`} />
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable site summary" />
+{siteConfig.author.sameAs.map((href) => <link rel="me" href={href} />)}
 
 <!-- Page Metadata -->
-<link rel="canonical" href={formatCanonicalURL(canonicalURL)} />
+<link rel="canonical" href={canonical} />
 <meta name="description" content={description} />
+<meta name="author" content={siteConfig.author.name} />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
 
 <!-- Open Graph / Facebook -->
-<meta property="og:type" content={pageType} />
-<meta property="og:url" content={formatCanonicalURL(canonicalURL)} />
+<meta property="og:type" content={ogType} />
+<meta property="og:site_name" content={siteConfig.title} />
+<meta property="og:locale" content="en_US" />
+<meta property="og:url" content={canonical} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 {resolvedImage?.src && <meta property="og:image" content={resolvedImage.src} />}
 {resolvedImage?.alt && <meta property="og:image:alt" content={resolvedImage.alt} />}
 
 <!-- X/Twitter -->
-<meta property="twitter:card" content="summary_large_image" />
-<meta property="twitter:url" content={formatCanonicalURL(canonicalURL)} />
-<meta property="twitter:title" content={title} />
-<meta property="twitter:description" content={description} />
-{resolvedImage?.src && <meta property="twitter:image" content={resolvedImage.src} />}
-{resolvedImage?.alt && <meta name="twitter:image:alt" content={resolvedImage?.alt} />}
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+{resolvedImage?.src && <meta name="twitter:image" content={resolvedImage.src} />}
+{resolvedImage?.alt && <meta name="twitter:image:alt" content={resolvedImage.alt} />}
+
+<!-- Structured data -->
+<script type="application/ld+json" set:html={graph} />
