@@ -44,3 +44,7 @@ REAPER stays the single source of truth. The system reads the actual project sta
 ## What it taught me
 
 Most of the work in AI music tools is not the AI. It is defining what the system is allowed to do, verifying that it did it, and making every step reversible. Producers will only hand over control to tools they can trust and undo, the same lesson I apply to the products I ship at work.
+
+## Links
+
+- GitHub: [freecoderer/reaper-ai](https://github.com/freecoderer/reaper-ai)

@@ -29,3 +29,7 @@ Next.js and TypeScript, a Praat script for non-interactive pitch analysis, Zod-v
 ## What it taught me
 
 Feedback a singer can understand in the moment, like the live tuner, matters as much as a precise measurement at the end.
+
+## Links
+
+- GitHub: [freecoderer/vocal-profile-calibrator](https://github.com/freecoderer/vocal-profile-calibrator)

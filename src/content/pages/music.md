@@ -20,7 +20,7 @@ Dreamy synth pads, warm and organic textures, natural guitar performances, melod
 - **Ableton Live 12** is my main DAW, with real guitar whenever it's practical and virtual instruments such as Arturia Analog Lab V and Serum 2 when they're faster.
 - **Preset first, then shape:** I start from the closest sound and build character with effect chains (chorus, filtering, light saturation, reverb) instead of starting from an empty synth.
 - **AI as a studio assistant, not the artist:** my [AI-assisted home studio](/projects/ai-assisted-home-studio/) handles the tedious parts, while the ideas, decisions and the final listen stay with me.
-- **Tools I built for my own writing:** [reaper-ai](/projects/reaper-ai/) for producing by conversation in REAPER, [Auto Composer](/projects/auto-composer/) for song structure and arrangement ideas, and a [vocal range calibrator](/projects/vocal-profile-calibrator/) so melodies fit my voice.
+- **Tools I built for my own writing:** [reaper-ai](/projects/reaper-ai/) ([GitHub](https://github.com/freecoderer/reaper-ai)) for producing by conversation in REAPER, [Auto Composer](/projects/auto-composer/) for song structure and arrangement ideas, and a [vocal range calibrator](/projects/vocal-profile-calibrator/) so melodies fit my voice.
 
 ## Learning the craft and the business
 
