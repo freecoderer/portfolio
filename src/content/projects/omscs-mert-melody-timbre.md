@@ -52,3 +52,7 @@ Synthetic single-line melodies, one SoundFont, four instruments, one averaging m
 ## Skills
 
 Experiment design · music information retrieval · audio rendering and QA · Python, librosa, FluidSynth, Hugging Face Transformers · bootstrap statistics · technical writing
+
+## Documents
+
+- [Presentation slides (PDF, 6 pages)](/files/mert-melody-timbre-presentation.pdf): the question, the test design and the main results.

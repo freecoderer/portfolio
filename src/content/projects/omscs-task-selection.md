@@ -39,3 +39,7 @@ I proposed the project idea, set up the needfinding survey and recruited partici
 ## Methods and tools
 
 Surveys · app-review mining (Python) · heuristic evaluation · brainstorming and dot voting · wireframes · Wilcoxon and descriptive statistics · HTML/CSS/JavaScript prototype · video prototype
+
+## Documents
+
+- [Team report (PDF, 91 pages)](/files/context-switch-team-report.pdf): survey, review mining, prototypes, both evaluations and the appendices. Written with Hyojung Lee and Lipsa Priyadarsini; contact details are removed.

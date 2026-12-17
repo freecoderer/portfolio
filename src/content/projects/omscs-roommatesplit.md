@@ -41,3 +41,7 @@ The most useful outcome of discovery can be a clear "not yet". Writing down what
 ## Methods
 
 Customer-discovery interviews · business model canvas · market sizing (TAM, SAM, target market) · pricing interviews · pitch presentations
+
+## Documents
+
+- [Final presentation (PDF, 12 slides)](/files/roommatesplit-final-presentation.pdf): what we thought, what we asked, what we learned and what changed. Team 31: Hayden Arnold, Dong Hyeon Kim, Paing Thu Thu Aung and Amirbehzad Eslami.

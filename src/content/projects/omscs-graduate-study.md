@@ -13,7 +13,7 @@ period: 'Jan 2026 – May 2027'
 
 I studied for an M.S. in Computer Science at the **Georgia Institute of Technology** through OMSCS, the online master's program, specializing in **Human-Computer Interaction**. I did it while working full time in Seoul, so most of my teamwork happened across time zones with classmates around the world. When a project topic was mine to choose, I chose music.
 
-_Following Georgia Tech's academic honor code, I share descriptions and results but not course code or assignment solutions._
+_Following Georgia Tech's academic honor code, I don't share course code. Project reports and slides are shared as submitted, with contact details removed, and team documents credit every co-author._
 
 ## Spring 2026
 
@@ -49,6 +49,8 @@ Building financial models for business decisions, useful background for reading 
 ### CS 7470 Mobile and Ubiquitous Computing
 
 Sensors and sensor data analysis, applied machine learning, prototyping with Arduino, gesture interfaces (including a gesture-controlled music player exercise), head-worn displays, context-aware computing, location and privacy, plus a group project.
+
+- **Group project:** recognition status and error feedback for a shadow-puppetry interface: a visual stage shown beside the puppet's current action, its input status and recent history, compared with a plain stage-and-log baseline in a six-person pilot study. [Final report (PDF)](/files/shadow-puppetry-muc-report.pdf), written with Andrew Rodriguez, Brian Dunn, Fadhli Ong and Koji Miyakawa.
 
 ### CS 8803 Global Entrepreneurship
 

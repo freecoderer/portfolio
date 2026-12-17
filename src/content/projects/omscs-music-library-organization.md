@@ -54,3 +54,7 @@ Music products live or die on trust and control. Listeners will use automation f
 ## Methods and tools
 
 Surveys · heuristic evaluation · brainstorming · low-fidelity wireframes (Wireframe.cc) · think-aloud evaluation · Likert-scale analysis · Figma prototyping · video prototype
+
+## Documents
+
+- [Full project report (PDF, 31 pages)](/files/music-library-hci-report.pdf): needfinding, all three prototypes, evaluation data and the final design. My contact details are removed.

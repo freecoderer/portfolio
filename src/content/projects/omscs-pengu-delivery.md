@@ -35,3 +35,7 @@ Sound is part of game feel. A slide or a cracking ice bridge feels right only wh
 ## Tools
 
 Unity · C# · Git
+
+## Documents
+
+- [Game proposal (PDF, 2 pages)](/files/pengu-delivery-proposal.pdf) and [pitch deck (PDF, 9 slides)](/files/pengu-delivery-deck.pdf) by The Penguins: Yiting Liu, Michelle Shi Hui Lim, Sushma Sharma, Dong Hyeon Kim and Hua-Rong Hsu.
