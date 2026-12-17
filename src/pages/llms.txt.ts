@@ -23,7 +23,7 @@ export const GET: APIRoute = async ({ site }) => {
 
 > ${siteConfig.description}
 
-${author.name} is a ${author.jobTitle} at Neutune (${author.worksFor.url}), an AI music company in Seoul, South Korea, founded in 2020 by researchers from KAIST's Music and Audio Computing Lab. Since November 2025 ${author.name} has run release management and QA for Neutune's products, including MixAudio (a licensed AI remix platform with attribution recorded at creation) and NeuSynth (an AI stem generator for producers, in the DAW and the browser), working in English every day with an international team. Neutune's third product, musicDNA, provides component-level music identification and attribution for rights holders. ${author.name} is building a long-term career in the music industry and has studied the music business through Berklee Online.
+${author.name} works in ${author.jobTitle} at Neutune (${author.worksFor.url}), an AI music company in Seoul, South Korea, founded in 2020 by researchers from KAIST's Music and Audio Computing Lab. Since November 2025 ${author.name} has run release management and QA for Neutune's products, including MixAudio (a licensed AI remix platform with attribution recorded at creation) and NeuSynth (an AI stem generator for producers, in the DAW and the browser), working in English every day with an international team. Neutune's third product, musicDNA, provides component-level music identification and attribution for rights holders. ${author.name} is building a long-term career in the music industry and has studied the music business through Berklee Online.
 
 Key facts:
 - Current role: ${author.jobTitle}, Neutune (November 2025 – present).
@@ -35,7 +35,7 @@ Key facts:
 - Own music: writes and produces indie, dream-pop and bedroom-pop songs in Ableton Live; first original release in the works. Builds personal music tools, including reaper-ai (a natural-language production system on REAPER).
 - Interests: music products for artists, producers, listeners and rights holders; music metadata and attribution; working with international teams.
 - Location: Seoul, South Korea (KST, UTC+9). Experienced with asynchronous, written collaboration across time zones.
-- Languages: Korean (native), English (professional; IELTS 7.0, OPIc AL).
+- Languages: Korean (native), English (professional; IELTS 7.5, OPIc AL).
 - Contact: ${author.email} · ${author.sameAs.join(' · ')}
 
 ## About

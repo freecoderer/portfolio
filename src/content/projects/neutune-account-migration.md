@@ -5,7 +5,7 @@ publishDate: '2026-12-15'
 isFeatured: true
 category: 'music'
 company: 'Neutune'
-role: 'Project Operation & QA Specialist'
+role: 'Product Operation'
 period: 'Sep – Dec 2026'
 ---
 

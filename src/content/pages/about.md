@@ -12,7 +12,7 @@ seo:
 
 ## In short
 
-I'm **Dong Hyeon Kim (김동현)**, and music is where I build my career. I'm a Project Operation & QA Specialist at **[Neutune](https://neutune.com)**, an AI music company in Seoul founded by researchers from KAIST's Music and Audio Computing Lab. Since November 2025 I have run delivery, release management and QA for Neutune's products: **MixAudio**, an AI music agent for remixing and listening; **NeuSynth**, an AI layer-generation tool for producers; and **MusicDNA**, a system for music attribution and provenance. I work in English every day with teammates in several countries.
+I'm **Dong Hyeon Kim (김동현)**, and music is where I build my career. I work in Product Operation at **[Neutune](https://neutune.com)**, an AI music company in Seoul founded by researchers from KAIST's Music and Audio Computing Lab. Since November 2025 I have run delivery, release management and QA for Neutune's products: **MixAudio**, an AI music agent for remixing and listening; **NeuSynth**, an AI layer-generation tool for producers; and **MusicDNA**, a system for music attribution and provenance. I work in English every day with teammates in several countries.
 
 I hold an **M.S. in Computer Science from Georgia Tech (OMSCS)**, specializing in Human-Computer Interaction, and a bachelor's in Computer Science from The Catholic University of Korea. I have also studied the music business through **Berklee Online**.
 
@@ -31,7 +31,7 @@ Music tools that respect the people behind the music: producers who need the rig
 
 ## Experience
 
-### Neutune (MixAudio) · Project Operation & QA Specialist
+### Neutune (MixAudio) · Product Operation
 
 _Full-time · Seoul · November 2025 – Present_
 
@@ -93,7 +93,7 @@ _Internship · Seoul · July 2024 – August 2024_
 ## Languages
 
 - **Korean:** native.
-- **English:** professional working proficiency (IELTS 7.0, OPIc AL). I use English every day at work with Neutune's international team.
+- **English:** professional working proficiency (IELTS 7.5, OPIc AL). I use English every day at work with Neutune's international team.
 
 ## Certifications
 
@@ -138,7 +138,7 @@ _Internship · Seoul · July 2024 – August 2024_
 ## FAQ
 
 **Who is Dong Hyeon Kim?**
-Dong Hyeon Kim (김동현) is a Project Operation & QA Specialist at Neutune, an AI music company in Seoul, responsible for release management, QA and delivery across MixAudio, NeuSynth and MusicDNA.
+Dong Hyeon Kim (김동현) works in Product Operation at Neutune, an AI music company in Seoul, responsible for release management, QA and delivery across MixAudio, NeuSynth and MusicDNA.
 
 **What has Dong Hyeon shipped at Neutune?**
 Releases and QA for the NeuSynth v1.0 public release (September 2026) and its browser and MIDI melody updates, the MixAudio beta launch, and the move to one Neutune account with the retirement of the original MixAudio service.

@@ -87,7 +87,7 @@ const siteConfig: SiteConfig = {
     author: {
         name: 'Dong Hyeon Kim',
         alternateName: ['김동현', 'Donghyeon Kim', 'Donghyun Kim'],
-        jobTitle: 'Project Operation & QA Specialist',
+        jobTitle: 'Product Operation',
         worksFor: { name: 'Neutune', url: 'https://neutune.com' },
         alumniOf: [
             { name: 'Georgia Institute of Technology', url: 'https://www.gatech.edu' },
@@ -222,7 +222,7 @@ const siteConfig: SiteConfig = {
             },
             {
                 title: 'Korean and English',
-                text: 'Native Korean and professional English (IELTS 7.0, OPIc AL), useful for teams working between the Korean music scene and the rest of the world.'
+                text: 'Native Korean and professional English (IELTS 7.5, OPIc AL), useful for teams working between the Korean music scene and the rest of the world.'
             },
             {
                 title: 'Music business, not only product',
