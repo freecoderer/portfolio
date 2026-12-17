@@ -129,7 +129,7 @@ _Internship · Seoul · July 2024 – August 2024_
 - **President**, DINO, a startup club at The Catholic University of Korea (August 2023 – July 2024), where Mylist and Duett were built.
 - **President**, LikeLion at The Catholic University of Korea (developer club); **core member**, Google Developer Student Club.
 - **Grand Prize**, Sejong City Job Competition.
-- **Excellence Award**, CUK Time Attack.
+- **Top Excellence Award**, CUK Time Attack.
 - **Outstanding Award**, AI-Driven Cultural Content Idea Competition (for Mylist).
 - **Outstanding Award**, Bucheon City Social Innovation Idea Competition.
 - **Encouragement Awards**, Catholic University Capstone Design Competition (two semesters in 2023), National Youth Ideathon, and Student Micro-Degree Design Competition.

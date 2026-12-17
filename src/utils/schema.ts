@@ -11,14 +11,14 @@ export function websiteId(site: URL) {
 }
 
 export function personSchema(site: URL): JsonLd {
-    const { author, image } = siteConfig;
+    const { author } = siteConfig;
     return {
         '@type': 'Person',
         '@id': personId(site),
         name: author.name,
         alternateName: author.alternateName,
         url: new URL('/', site).toString(),
-        image: image?.src ? new URL(image.src, site).toString() : undefined,
+        image: new URL(author.photo, site).toString(),
         jobTitle: author.jobTitle,
         worksFor: { '@type': 'Organization', ...author.worksFor },
         alumniOf: author.alumniOf.map((org) => ({ '@type': 'CollegeOrUniversity', ...org })),

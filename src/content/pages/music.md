@@ -3,6 +3,9 @@ title: My music
 seo:
   title: Music
   description: 'Dong Hyeon Kim (김동현) writes and produces indie, dream-pop and bedroom-pop music in Ableton Live. A first original release is in the works.'
+  image:
+    src: '/og-music.png'
+    alt: 'Music by Dong Hyeon Kim: first release, indie and dream pop from a home studio'
 ---
 
 Working on music products is my job. Making music is the reason I care about it. I write and produce at home, mostly **indie pop, dream pop, bedroom pop, shoegaze and slowcore**, with guitar at the center.

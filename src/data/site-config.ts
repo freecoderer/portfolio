@@ -49,6 +49,8 @@ export type Person = {
     knowsAbout: string[];
     knowsLanguage: { name: string; code: string }[];
     sameAs: string[];
+    /** Portrait used for the Person in structured data (the site image is a link-preview card). */
+    photo: string;
 };
 
 export type SiteConfig = {
@@ -81,8 +83,8 @@ const siteConfig: SiteConfig = {
     description:
         'Dong Hyeon Kim (김동현): release management and QA for AI music at Neutune (MixAudio, NeuSynth). Georgia Tech OMSCS (HCI), Berklee music business, Seoul.',
     image: {
-        src: '/dhkim.webp',
-        alt: 'Dong Hyeon Kim'
+        src: '/og-default.png',
+        alt: 'Dong Hyeon Kim: music-tech product and release operations'
     },
     author: {
         name: 'Dong Hyeon Kim',
@@ -121,7 +123,8 @@ const siteConfig: SiteConfig = {
             { name: 'Korean', code: 'ko' },
             { name: 'English', code: 'en' }
         ],
-        sameAs: ['https://www.linkedin.com/in/kdh1999/', 'https://github.com/freecoderer', 'https://www.instagram.com/cu_string/']
+        sameAs: ['https://www.linkedin.com/in/kdh1999/', 'https://github.com/freecoderer', 'https://www.instagram.com/cu_string/'],
+        photo: '/dhkimblackwhite.jpg'
     },
     headerNavLinks: [
         {
