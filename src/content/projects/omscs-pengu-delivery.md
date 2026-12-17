@@ -1,6 +1,6 @@
 ---
-title: 'Pengu Delivery: Level Design and Sound for a Physics Game'
-description: 'Georgia Tech game design team project in Unity: a delivery penguin sliding across ice. I designed the levels and their ice puzzles, and added the sound effects and music.'
+title: 'Pengu Delivery: Map Design, Scoring and Sound for a Physics Game'
+description: 'Georgia Tech game design team project in Unity: a delivery penguin sliding across ice. I designed the maps and ice puzzles, worked on the scoring metric, and added the sound effects and music.'
 publishDate: '2026-11-27'
 isFeatured: false
 category: 'study'
@@ -24,8 +24,9 @@ The team took it from pitch to alpha, playtesting and the final release.
 
 ## My part
 
-- Designed the **easy and medium levels**, including an alternate easy route.
+- Designed the **maps** for the easy and medium levels, including an alternate easy route.
 - Built the environment puzzles: **breakable ice**, bridges, invisible boundaries and level-specific gimmicks.
+- Worked on the **metric algorithm** behind fish collection and scoring.
 - Added the **sound effects and background music**.
 
 ## What it taught me

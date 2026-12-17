@@ -28,7 +28,7 @@ The core HCI course: needfinding, prototyping and evaluation, taught through two
 
 Individual milestones in Unity covering animated characters, physics, interactive environments, GUI and game AI, followed by a team game.
 
-- **Team game:** [Pengu Delivery](/projects/omscs-pengu-delivery/), a physics-based Unity game about a delivery penguin. I designed the levels and their ice puzzles, and added the **sound effects and background music**.
+- **Team game:** [Pengu Delivery](/projects/omscs-pengu-delivery/), a physics-based Unity game about a delivery penguin. I designed the maps and their ice puzzles, worked on the scoring metric, and added the **sound effects and background music**.
 
 ## Summer 2026
 
